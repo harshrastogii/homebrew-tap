@@ -1,10 +1,10 @@
-# Homebrew tap for Hearsay and Velic
+# Homebrew tap for Saymoth and Velic
 
 ```bash
-brew install --cask harshrastogii/tap/hearsay
+brew install --cask harshrastogii/tap/saymoth
 ```
 
-[Hearsay](https://github.com/harshrastogii/hearsay) is a desktop app for speech-to-text with the provider you choose.
+[Saymoth](https://github.com/harshrastogii/saymoth) is a desktop app for speech-to-text with the provider you choose.
 
 ```bash
 brew install --cask harshrastogii/tap/velic
