@@ -6,14 +6,13 @@ cask "velic" do
   version :latest
   sha256 :no_check
 
-  url "https://github.com/harshrastogii/velic/releases/latest/download/Velic_mac_#{arch}.dmg",
-      verified: "github.com/harshrastogii/velic/"
+  url "https://github.com/harshrastogii/velic/releases/latest/download/Velic_mac_#{arch}.dmg"
   name "Velic"
   desc "Video and music player"
   homepage "https://github.com/harshrastogii/velic"
 
   auto_updates true
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "Velic.app"
 
