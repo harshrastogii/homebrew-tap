@@ -6,8 +6,7 @@ cask "saymoth" do
   version :latest
   sha256 :no_check
 
-  url "https://github.com/harshrastogii/saymoth/releases/latest/download/Saymoth_mac_#{arch}.dmg",
-      verified: "github.com/harshrastogii/saymoth/"
+  url "https://github.com/harshrastogii/saymoth/releases/latest/download/Saymoth_mac_#{arch}.dmg"
   name "Saymoth"
   desc "Speech-to-text with the provider you choose"
   homepage "https://github.com/harshrastogii/saymoth"
